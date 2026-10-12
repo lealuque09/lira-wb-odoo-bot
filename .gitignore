@@ -1,0 +1,4 @@
+# Editor temp files
+*.tmp.*
+# Personal/financial files that landed here by accident (repo is public)
+blueprint/LEA2026081-payment_receipt.pdf
